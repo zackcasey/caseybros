@@ -1,0 +1,313 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+const reasons = [
+  {
+    title: 'Figure Out What\'s Possible',
+    body: 'Know what will work in your space — and what won\'t — before you buy materials or start cutting.',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>`,
+  },
+  {
+    title: 'Build With Confidence',
+    body: 'A clear plan and someone to bounce ideas off of means fewer costly mistakes and a lot less guesswork.',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>`,
+  },
+  {
+    title: 'Skip the Full Renovation',
+    body: 'Not every project needs a $15,000 remodel or a contractor for every step. Sometimes you just need direction.',
+    icon: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" class="w-7 h-7"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg>`,
+  },
+];
+
+const deliverables = [
+  'An honest read on what\'s possible in your space',
+  'Practical, personalized guidance',
+  'Material and finish recommendations',
+  'Measurements, where needed',
+  'A clear plan you can actually follow',
+  'Confidence to take on the project yourself',
+];
+
+const faqs = [
+  {
+    q: 'Do I need to know exactly what I want?',
+    a: 'Not at all. Most people come to a Bro Sesh with a general direction — or just a problem they want to solve. Figuring out what\'s possible is part of the job.',
+  },
+  {
+    q: 'What\'s the difference between the three options?',
+    a: 'Virtual and In-Home Bro Sesh are conversations — we talk through your project, troubleshoot, and point you in the right direction. Project Blueprint goes further: a full written plan with measurements, materials, and a construction roadmap you can hand yourself (or a contractor) and execute from.',
+  },
+  {
+    q: 'Can I work with Casey Brothers if I don\'t live nearby?',
+    a: 'Yes. Virtual Bro Sesh is available from anywhere. In-Home Bro Sesh and Project Blueprint are available within our service area around Durham, NC.',
+  },
+  {
+    q: 'What if I decide I\'d rather have Casey Brothers build it?',
+    a: 'That happens often, and it\'s an easy switch. If you move into a full Design & Build project with us, your Bro Sesh fee is applied toward your project total.',
+  },
+  {
+    q: 'How long does a session last?',
+    a: 'Virtual sessions typically run 30–60 minutes. In-Home sessions run 60–90 minutes depending on the scope. Project Blueprint is a multi-day turnaround after our initial conversation.',
+  },
+];
+---
+
+<BaseLayout
+  title="Bro Sesh | Casey Brothers Custom Builds"
+  description="DIY consultation and project planning from Casey Brothers — virtual or in-home guidance, plus detailed project blueprints, for homeowners who want to build it themselves."
+>
+  <Nav />
+
+  <!-- ─── Hero ─────────────────────────────────────────────────────── -->
+  <section class="relative min-h-[85vh] flex items-end">
+    <img
+      src="/images/stock-workshop.jpg"
+      alt="Planning a DIY home project"
+      class="absolute inset-0 w-full h-full object-cover"
+    >
+    <div class="absolute inset-0 bg-gradient-to-t from-[#211810] via-[#211810]/50 to-[#211810]/10"></div>
+    <div class="relative z-10 mx-auto max-w-7xl px-6 pt-28 pb-24 md:pb-32 w-full">
+      <p class="eyebrow mb-5">Bro Sesh</p>
+      <h1 class="font-display text-5xl md:text-7xl font-bold text-white leading-[1.05] max-w-2xl mb-6">
+        You Don't Have to Figure It All Out on Your Own
+      </h1>
+      <p class="text-white/70 text-lg max-w-lg leading-relaxed mb-10">
+        Our DIY consultation and project-planning service. We bring the experience, practical advice, and know-how. You bring the project.
+      </p>
+      <a href="/contact?service=bro-sesh" class="inline-flex items-center bg-[#c8a96e] hover:bg-[#a8893e] text-[#211810] font-bold tracking-widest uppercase text-sm px-8 py-4 rounded-sm transition-colors">
+        Start a Bro Sesh
+      </a>
+    </div>
+  </section>
+
+  <!-- ─── Origin Story ─────────────────────────────────────────────── -->
+  <section class="bg-[#faf7f2] py-28 border-b border-[#ede7db]">
+    <div class="mx-auto max-w-3xl px-6">
+      <p class="eyebrow mb-4 text-center">Where It Started</p>
+      <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight mb-8 text-center">Why Bro Sesh?</h2>
+      <p class="text-[#4f4035] text-lg leading-relaxed mb-5">
+        We started Casey Brothers by tackling projects in our own homes — figuring things out as we went, learning new skills, making mistakes, and realizing just how much you can do yourself with the right guidance.
+      </p>
+      <p class="text-[#4f4035] text-lg leading-relaxed mb-5">
+        Along the way, we realized not every home project needs a $15,000 renovation or a contractor hired to handle every step. Sometimes you just need a little direction, a solid plan, someone to bounce ideas off of, or help figuring out how to actually build what you've envisioned.
+      </p>
+      <p class="text-[#4f4035] text-lg leading-relaxed mb-5">
+        That's the idea behind Bro Sesh. We want to help homeowners take on projects of their own — building something from scratch, improving a space, working through a design, or tackling something they've been putting off because they don't know where to start.
+      </p>
+      <p class="font-display text-2xl font-bold text-[#211810] text-center mt-10">
+        We bring the experience. You bring the project.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── Why Bro Sesh Matters ─────────────────────────────────────── -->
+  <section class="bg-[#f5f0e8] py-28">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="max-w-xl mb-16">
+        <p class="eyebrow mb-4">Why It Matters</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight">Why Start With a Bro Sesh?</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-12">
+        {reasons.map(r => (
+          <div>
+            <div class="text-[#c8a96e] mb-5" set:html={r.icon} />
+            <h3 class="font-display font-bold text-[#211810] text-xl mb-3">{r.title}</h3>
+            <p class="text-[#4f4035] leading-relaxed">{r.body}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── The Three Offerings ──────────────────────────────────────── -->
+  <section class="bg-[#faf7f2] py-28 border-t border-[#ede7db]">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="max-w-xl mb-16">
+        <p class="eyebrow mb-4">Choose Your Path</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight">Three Ways to Get Started</h2>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <!-- Virtual -->
+        <div class="bg-[#fdf9f5] border border-[#e6dfd4] rounded-sm p-8 flex flex-col">
+          <p class="eyebrow mb-4">Virtual</p>
+          <h3 class="font-display text-2xl font-bold text-[#211810] mb-2">Virtual Bro Sesh</h3>
+          <p class="text-[#c8a96e] font-display font-bold text-2xl mb-5">$199</p>
+          <p class="text-[#4f4035] leading-relaxed mb-8">A one-on-one virtual conversation to talk through your project, troubleshoot, explore options, and get practical guidance — from anywhere.</p>
+          <ul class="space-y-3 text-[#4f4035] text-sm mb-10 flex-1">
+            {[
+              'Video consultation',
+              'Review of inspiration photos',
+              'Design & layout ideas',
+              'Material guidance',
+              'Personalized next steps',
+            ].map(item => (
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-[#c8a96e] flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+          <a href="/contact?service=virtual-bro-sesh" class="inline-flex justify-center items-center border border-[#211810] text-[#211810] hover:bg-[#211810] hover:text-white font-bold tracking-widest uppercase text-xs px-6 py-3.5 rounded-sm transition-colors">
+            Book a Virtual Bro Sesh
+          </a>
+        </div>
+
+        <!-- In-Home -->
+        <div class="bg-[#211810] border border-[#211810] rounded-sm p-8 flex flex-col">
+          <p class="eyebrow mb-4">In-Home</p>
+          <h3 class="font-display text-2xl font-bold text-white mb-2">In-Home Bro Sesh</h3>
+          <p class="text-[#c8a96e] font-display font-bold text-2xl mb-5">$349</p>
+          <p class="text-white/60 leading-relaxed mb-8">We come to you — assess the space, take measurements, talk through options, and help you land on a direction in person.</p>
+          <ul class="space-y-3 text-white/70 text-sm mb-10 flex-1">
+            {[
+              'In-home consultation',
+              'Measurements',
+              'Collaborative walkthrough',
+              'Material & finish recommendations',
+              'Personalized next steps',
+            ].map(item => (
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-[#c8a96e] flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+          <a href="/contact?service=in-home-bro-sesh" class="inline-flex justify-center items-center bg-[#c8a96e] hover:bg-[#a8893e] text-[#211810] font-bold tracking-widest uppercase text-xs px-6 py-3.5 rounded-sm transition-colors">
+            Book an In-Home Bro Sesh
+          </a>
+        </div>
+
+        <!-- Project Blueprint -->
+        <div class="bg-[#fdf9f5] border border-[#e6dfd4] rounded-sm p-8 flex flex-col">
+          <p class="eyebrow mb-4">Comprehensive</p>
+          <h3 class="font-display text-2xl font-bold text-[#211810] mb-2">Project Blueprint</h3>
+          <p class="text-[#c8a96e] font-display font-bold text-2xl mb-5">Custom Quote</p>
+          <p class="text-[#4f4035] leading-relaxed mb-8">A complete, detailed plan for homeowners who want to build it themselves — materials, measurements, construction approach, and a roadmap for execution.</p>
+          <ul class="space-y-3 text-[#4f4035] text-sm mb-10 flex-1">
+            {[
+              'In-depth project assessment',
+              'Measurements & material list',
+              'Construction approach & sequencing',
+              'Written, step-by-step roadmap',
+              'Ongoing questions as you build',
+            ].map(item => (
+              <li class="flex items-start gap-3">
+                <svg class="w-4 h-4 text-[#c8a96e] flex-shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                {item}
+              </li>
+            ))}
+          </ul>
+          <a href="/contact?service=project-blueprint" class="inline-flex justify-center items-center border border-[#211810] text-[#211810] hover:bg-[#211810] hover:text-white font-bold tracking-widest uppercase text-xs px-6 py-3.5 rounded-sm transition-colors">
+            Get a Project Blueprint
+          </a>
+        </div>
+
+      </div>
+
+      <p class="text-center text-[#4f4035] text-sm mt-8">
+        If you decide to build with Casey Brothers instead, your Bro Sesh fee is applied toward your project total.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── What You'll Walk Away With ───────────────────────────────── -->
+  <section class="bg-[#f5f0e8] py-28">
+    <div class="mx-auto max-w-7xl px-6 grid md:grid-cols-2 gap-16 items-center">
+
+      <div>
+        <p class="eyebrow mb-4">Deliverables</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight mb-8">What You'll Walk Away With</h2>
+        <ul class="space-y-4">
+          {deliverables.map(item => (
+            <li class="flex items-start gap-4 text-[#4f4035] leading-relaxed">
+              <span class="w-1.5 h-1.5 rounded-full bg-[#c8a96e] flex-shrink-0 mt-2.5"></span>
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <div class="rounded-sm overflow-hidden">
+        <img
+          src="/images/stock-tools.jpg"
+          alt="Tools ready for a DIY home project"
+          class="w-full h-96 object-cover"
+        >
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ─── FAQ ─────────────────────────────────────────────────────── -->
+  <section class="bg-[#faf7f2] py-28 border-t border-[#ede7db]">
+    <div class="mx-auto max-w-3xl px-6">
+      <div class="mb-14 text-center">
+        <p class="eyebrow mb-4">FAQ</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="divide-y divide-[#ede7db]" id="faq">
+        {faqs.map((faq, i) => (
+          <div class="faq-item py-6">
+            <button
+              class="faq-trigger w-full text-left flex items-center justify-between gap-4 group"
+              aria-expanded="false"
+            >
+              <span class="font-display font-bold text-[#211810] text-lg group-hover:text-[#c8a96e] transition-colors">{faq.q}</span>
+              <svg class="faq-icon w-5 h-5 text-[#c8a96e] flex-shrink-0 transition-transform duration-300" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
+            </button>
+            <div class="faq-answer hidden pt-4 pr-8">
+              <p class="text-[#4f4035] leading-relaxed">{faq.a}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Final CTA ────────────────────────────────────────────────── -->
+  <section class="bg-[#211810] py-32">
+    <div class="mx-auto max-w-3xl px-6 text-center">
+      <p class="eyebrow mb-5">Get Started</p>
+      <h2 class="font-display text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
+        Ready to Start<br>Your Own Project?
+      </h2>
+      <p class="text-white/60 text-lg leading-relaxed mb-10 max-w-xl mx-auto">
+        Whether you're planning a built-in, a mudroom, a closet, or something else entirely, we'll help you get there.
+      </p>
+      <a href="/contact?service=bro-sesh" class="inline-flex items-center bg-[#c8a96e] hover:bg-[#a8893e] text-[#211810] font-bold tracking-widest uppercase text-sm px-10 py-4 rounded-sm transition-colors">
+        Start Your Bro Sesh
+      </a>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.faq-trigger').forEach(trigger => {
+    trigger.addEventListener('click', () => {
+      const item   = trigger.closest('.faq-item')!;
+      const answer = item.querySelector('.faq-answer')!;
+      const icon   = trigger.querySelector('.faq-icon')!;
+      const open   = trigger.getAttribute('aria-expanded') === 'true';
+
+      // Close all others
+      document.querySelectorAll('.faq-item').forEach(other => {
+        if (other !== item) {
+          other.querySelector('.faq-answer')!.classList.add('hidden');
+          other.querySelector('.faq-trigger')!.setAttribute('aria-expanded', 'false');
+          (other.querySelector('.faq-icon') as HTMLElement).style.transform = '';
+        }
+      });
+
+      trigger.setAttribute('aria-expanded', open ? 'false' : 'true');
+      answer.classList.toggle('hidden', open);
+      (icon as HTMLElement).style.transform = open ? '' : 'rotate(45deg)';
+    });
+  });
+</script>

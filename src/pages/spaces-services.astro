@@ -1,0 +1,171 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+
+const spaces = [
+  { title: 'Built-Ins & Custom Cabinetry', body: 'Framed doors, hand-fit joinery, and hardware chosen to match the room — media consoles, dry bars, and kitchen or bar storage built to fit the space.' },
+  { title: 'Mudrooms & Entryways', body: 'Entryway storage built around your family\'s daily routine, from coats and shoes to everyday clutter — practical, and polished the moment you walk in.' },
+  { title: 'Closets & Storage', body: 'Floor-to-ceiling shelving and custom layouts designed around what you actually own, not a one-size-fits-all insert.' },
+  { title: 'Pantries', body: 'Organized, functional pantry storage designed to fit your kitchen and how your family actually cooks and shops.' },
+  { title: 'Laundry Rooms', body: 'Custom cabinetry and storage that make the laundry room more functional, and more finished.' },
+  { title: 'Room Transformations', body: 'A more involved rework of a space — reimagining how a room is laid out and used, not just adding storage to it.' },
+  { title: 'Trim, Wall Treatments & Architectural Details', body: 'Custom trim, paneling, and wall treatments that add character and make a space feel finished and intentional.' },
+];
+
+const phases = [
+  { number: '01', title: 'Concepting', body: 'We start with a conversation about your space, your goals, and your budget, then sketch out a preliminary concept and check feasibility.' },
+  { number: '02', title: 'Planning', body: 'We develop the plan — layouts, materials, costs, and timeline — so you know exactly what to expect before anything is built.' },
+  { number: '03', title: 'Execution', body: 'We build and install with precision and care, with quality checks along the way, so the finished space matches the vision we started with.' },
+];
+---
+
+<BaseLayout
+  title="Spaces & Services | Casey Brothers Custom Builds"
+  description="Custom built-ins, mudrooms, closets, pantries, laundry rooms, and room transformations — designed and built around how you live, in Durham, NC."
+>
+  <Nav />
+
+  <!-- ─── Hero ─────────────────────────────────────────────────────── -->
+  <section class="relative min-h-[85vh] flex items-end">
+    <img
+      src="/images/finished-entryway.png"
+      alt="A fully finished custom entryway and mudroom"
+      class="absolute inset-0 w-full h-full object-cover"
+    >
+    <div class="absolute inset-0 bg-gradient-to-t from-[#211810] via-[#211810]/60 to-[#211810]/20"></div>
+    <div class="relative z-10 mx-auto max-w-7xl px-6 pt-28 pb-24 md:pb-32 w-full">
+      <p class="eyebrow mb-5">Spaces &amp; Services</p>
+      <h1 class="font-display text-5xl md:text-7xl font-bold text-white leading-[1.05] max-w-2xl mb-6">
+        Custom Spaces, Built Around Your Home
+      </h1>
+      <p class="text-white/70 text-lg max-w-lg leading-relaxed mb-10">
+        We design and build custom spaces that make your home more functional, personal, and beautiful — from a single built-in to a full room transformation. Every project is designed around your home and how you actually live in it, then built and installed by the same team from start to finish.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="/contact" class="inline-flex items-center bg-[#c8a96e] hover:bg-[#a8893e] text-[#211810] font-bold tracking-widest uppercase text-sm px-8 py-4 rounded-sm transition-colors">
+          Start Your Project
+        </a>
+        <a href="/portfolio" class="inline-flex items-center border border-white/30 hover:border-white text-white font-semibold tracking-wider uppercase text-sm px-8 py-4 rounded transition-colors">
+          See Our Work
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Spaces We Build ──────────────────────────────────────────── -->
+  <section class="bg-[#faf7f2] py-28 border-b border-[#ede7db]">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="max-w-xl mb-16">
+        <p class="eyebrow mb-4">Spaces We Build</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight">Thoughtful Projects, Throughout Your Home</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 md:grid-cols-4 gap-10">
+        {spaces.map(s => (
+          <div>
+            <h3 class="font-display font-bold text-[#211810] text-lg mb-2">{s.title}</h3>
+            <p class="text-[#4f4035] text-sm leading-relaxed">{s.body}</p>
+          </div>
+        ))}
+      </div>
+      <p class="text-[#4f4035] text-sm leading-relaxed mt-14 max-w-2xl">
+        Don't see your project listed? We take on all kinds of thoughtful improvements that help a space work better and feel more like you — if it's a space in your home, there's a good chance we can help.
+      </p>
+    </div>
+  </section>
+
+  <!-- ─── Recent Work: Cabinetry ───────────────────────────────────── -->
+  <section class="bg-[#f5f0e8] py-28">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="max-w-xl mb-16">
+        <p class="eyebrow mb-4">Recent Work</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight mb-5">Custom Kitchen Island Cabinetry</h2>
+        <p class="text-[#4f4035] leading-relaxed">Gray shaker-style cabinetry with brushed nickel hardware, built and installed as a kitchen island with bar seating on one side.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <img src="/images/kitchen-island-builtin.jpg" alt="Custom gray kitchen island cabinetry installed next to a built-in oven" class="w-full h-80 md:h-96 object-cover rounded-sm">
+        <img src="/images/kitchen-island-bar.jpg" alt="Custom kitchen island cabinetry with raised bar seating" class="w-full h-80 md:h-96 object-cover rounded-sm">
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Recent Work: Entryway & Storage ──────────────────────────── -->
+  <section class="bg-[#f5f0e8] py-28 border-t border-[#ede7db]">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="max-w-xl mb-16">
+        <p class="eyebrow mb-4">Recent Work</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight mb-5">Entryway &amp; Everyday Storage</h2>
+        <p class="text-[#4f4035] leading-relaxed">A custom mudroom built around a family's daily routine, paired with a closet designed around what the homeowner actually owns.</p>
+      </div>
+      <div class="grid md:grid-cols-2 gap-6">
+        <img src="/images/entryway-mudroom.png" alt="Custom entryway mudroom with cubbies and hooks" class="w-full h-80 md:h-96 object-cover rounded-sm">
+        <img src="/images/closet-builtin.png" alt="Custom closet built-in with floor-to-ceiling shelving" class="w-full h-80 md:h-96 object-cover rounded-sm">
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Our Approach ─────────────────────────────────────────────── -->
+  <section class="bg-[#faf7f2] py-28 border-t border-[#ede7db]">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="max-w-xl mb-16">
+        <p class="eyebrow mb-4">How We Work</p>
+        <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight">Designed for Your Space, Built to Last</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 mb-20">
+        {phases.map(phase => (
+          <div class="bg-[#fdf9f5] rounded p-8 border border-[#e6dfd4]">
+            <p class="font-display text-5xl font-bold text-[#c8a96e]/30 mb-4">{phase.number}</p>
+            <h3 class="font-display text-xl font-bold text-[#211810] mb-3">{phase.title}</h3>
+            <p class="text-[#4f4035] text-sm leading-relaxed">{phase.body}</p>
+          </div>
+        ))}
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-16 items-center">
+        <div class="rounded-sm overflow-hidden order-2 md:order-1">
+          <img
+            src="/images/cabinet-details.png"
+            alt="Close-up detail of stained custom cabinetry doors, drawers, and brass hardware"
+            class="w-full h-96 object-cover"
+          >
+        </div>
+        <div class="order-1 md:order-2">
+          <p class="eyebrow mb-4">Craftsmanship</p>
+          <h2 class="font-display text-4xl md:text-5xl font-bold text-[#211810] leading-tight mb-6">Materials and Details That Hold Up</h2>
+          <p class="text-[#4f4035] leading-relaxed mb-4">
+            We choose materials, finishes, and hardware to fit both your space and how you'll use it day to day. Every joint, finish, and detail is executed with precision and care — the kind that's meant to last.
+          </p>
+          <p class="text-[#4f4035] leading-relaxed mb-8">
+            Not sure what you want yet? A <a href="/bro-sesh" class="underline hover:text-[#211810]">Bro Sesh</a> can help you figure out a direction before any decisions are final.
+          </p>
+          <p class="text-[#4f4035] leading-relaxed">
+            You'll work directly with Zack and Logan from the first conversation through final installation, so the space you end up with matches the vision you started with.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── Final CTA ────────────────────────────────────────────────── -->
+  <section class="bg-[#211810] py-32">
+    <div class="mx-auto max-w-3xl px-6 text-center">
+      <p class="eyebrow mb-5">Ready to Begin?</p>
+      <h2 class="font-display text-4xl md:text-5xl font-bold text-white leading-tight mb-6">
+        Let's Design Your<br>Custom Space.
+      </h2>
+      <p class="text-white/60 text-lg leading-relaxed mb-10 max-w-xl mx-auto">
+        Whether you have a clear vision, a rough idea, or just a space that isn't working for you yet, we'd love to hear about it.
+      </p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="/contact" class="inline-flex items-center bg-[#c8a96e] hover:bg-[#a8893e] text-[#211810] font-bold tracking-widest uppercase text-sm px-10 py-4 rounded-sm transition-colors">
+          Start Your Project
+        </a>
+        <a href="/bro-sesh" class="inline-flex items-center border border-white/30 hover:border-white text-white font-semibold tracking-wider uppercase text-sm px-10 py-4 rounded-sm transition-colors">
+          Not Sure Yet? Try a Bro Sesh
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <Footer />
+</BaseLayout>

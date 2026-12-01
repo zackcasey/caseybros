@@ -11,22 +11,22 @@ const testimonials = [
 
 const featured = [
   {
-    title: 'Custom Cabinetry',
-    description: 'A closer look at our custom cabinetry — framed doors, hand-fit joinery, and brass hardware, built to fit the space and finished with care.',
-    img: '/images/cabinet-details.png',
-    href: '/custom-cabinetry',
-  },
-  {
     title: 'Custom Entryway Mudroom',
     description: 'A fully custom entryway design built around the family\'s daily routine — practical storage that feels polished from the moment you walk in.',
     img: '/images/entryway-mudroom.png',
-    href: '/entryway-mudrooms',
+    href: '/spaces-services',
   },
   {
-    title: 'Home Office Built-In',
-    description: 'A custom home office built-in that blends practical storage with open display shelving. Integrated lighting, clean lines, and a warm stained finish create a functional centerpiece for the space.',
-    img: '/images/home-office-builtin.png',
-    href: '/home-office',
+    title: 'Coffee Bar Lounge',
+    description: 'A custom coffee bar built as the centerpiece of the room — styled cabinetry, open shelving, and finishes chosen to match the space.',
+    img: '/images/coffee-bar-lounge.png',
+    href: '/spaces-services',
+  },
+  {
+    title: 'Custom Built-In Library',
+    description: 'Floor-to-ceiling built-in shelving that turns an ordinary wall into a dedicated library — designed to fit the room and the collection.',
+    img: '/images/library-builtin.png',
+    href: '/spaces-services',
   },
 ];
 
@@ -56,28 +56,28 @@ const reasons = [
 
 <BaseLayout
   title="Casey Brothers Custom Builds | Durham, NC"
-  description="Custom cabinetry, built-ins, and home storage designed and built around how you live, in Durham, NC."
+  description="We design and build custom spaces that make your home more functional, personal, and beautiful. Built-ins, mudrooms, closets, pantries, and room transformations in Durham, NC."
 >
   <Nav />
 
   <!-- ─── Hero ─────────────────────────────────────────────────────── -->
-  <section class="relative h-screen min-h-[640px] flex items-end">
+  <section class="relative min-h-screen flex items-end">
     <img src="/images/hero-coffee-bar.jpg" alt="Custom coffee bar built-in" class="absolute inset-0 w-full h-full object-cover object-[center_65%]">
     <div class="absolute inset-0 bg-gradient-to-t from-[#211810] via-[#211810]/30 to-transparent"></div>
-    <div class="relative z-10 mx-auto max-w-7xl px-6 pb-24 md:pb-32">
+    <div class="relative z-10 mx-auto max-w-7xl px-6 pt-28 pb-24 md:pb-32">
       <p class="eyebrow mb-5">Durham, NC</p>
       <h1 class="font-display text-5xl md:text-7xl font-bold text-white leading-[1.05] max-w-2xl">
         Love Every Corner<br>of Your Home.
       </h1>
       <p class="mt-6 text-white/70 text-lg max-w-lg leading-relaxed">
-        From custom cabinetry to built-ins and home storage, you don't need finished plans to create a beautiful space. Whether you're starting with a rough idea or a clear vision, we'll design and build something uniquely yours.
+        We design and build custom spaces that make your home more functional, personal, and beautiful — built-ins, mudrooms, laundry rooms, closets, pantries, and full room transformations. You don't need finished plans to get started. Whether you're beginning with a rough idea or a clear vision, we'll design and build something uniquely yours.
       </p>
       <div class="mt-10 flex flex-wrap gap-4">
         <a href="/contact" class="inline-flex items-center bg-[#c8a96e] hover:bg-[#a8893e] text-[#211810] font-bold tracking-widest uppercase text-sm px-8 py-4 rounded transition-colors">
           Start Your Project
         </a>
-        <a href="/design-services" class="inline-flex items-center border border-white/30 hover:border-white text-white font-semibold tracking-wider uppercase text-sm px-8 py-4 rounded transition-colors">
-          Design Services
+        <a href="/spaces-services" class="inline-flex items-center border border-white/30 hover:border-white text-white font-semibold tracking-wider uppercase text-sm px-8 py-4 rounded transition-colors">
+          Spaces &amp; Services
         </a>
       </div>
     </div>
@@ -110,18 +110,18 @@ const reasons = [
         </div>
 
         <div class="border border-white/10 rounded-sm p-10 hover:border-[#c8a96e]/40 transition-colors group">
-          <p class="eyebrow mb-3">Design Only</p>
-          <h3 class="font-display text-2xl font-bold text-white mb-4">Design Consultation</h3>
-          <p class="text-white/60 leading-relaxed mb-8">Starting with inspiration photos, a rough sketch, or just a feeling? We'll develop a custom design tailored to your home and your lifestyle.</p>
+          <p class="eyebrow mb-3">DIY &amp; Planning</p>
+          <h3 class="font-display text-2xl font-bold text-white mb-4">Bro Sesh</h3>
+          <p class="text-white/60 leading-relaxed mb-8">Want to tackle a project yourself? Bro Sesh is our consultation and planning service — practical guidance, a solid plan, and someone to bounce ideas off of. You bring the project, we bring the know-how.</p>
           <ul class="space-y-2.5 text-white/60 text-sm mb-10">
-            {['Custom layouts', 'Concept renderings', 'Material & finish recommendations', 'Design revisions', 'A clear vision for your project'].map(item => (
+            {['Virtual or in-home consultation', 'Honest, practical guidance', 'Material & finish recommendations', 'A detailed project plan', 'Confidence to build it yourself'].map(item => (
               <li class="flex items-center gap-3">
                 <span class="w-1.5 h-1.5 rounded-full bg-[#c8a96e] flex-shrink-0"></span>
                 {item}
               </li>
             ))}
           </ul>
-          <a href="/design-services" class="inline-flex items-center border border-[#c8a96e] text-[#c8a96e] hover:bg-[#c8a96e] hover:text-[#211810] font-bold tracking-widest uppercase text-xs px-7 py-3.5 rounded transition-colors">
+          <a href="/bro-sesh" class="inline-flex items-center border border-[#c8a96e] text-[#c8a96e] hover:bg-[#c8a96e] hover:text-[#211810] font-bold tracking-widest uppercase text-xs px-7 py-3.5 rounded transition-colors">
             Learn More
           </a>
         </div>
@@ -143,7 +143,7 @@ const reasons = [
         {featured.map(p => (
           <a href={p.href} class="group block bg-[#fdf9f5] rounded-sm overflow-hidden border border-[#e6dfd4] hover:shadow-md transition-shadow">
             <div class="overflow-hidden aspect-[4/3]">
-              <img src={p.img} alt={p.title} class="w-full h-full object-cover group-hover:scale-103 transition-transform duration-500">
+              <img src={p.img} alt={p.title} class={`w-full h-full object-cover group-hover:scale-103 transition-transform duration-500 ${p.position ?? 'object-center'}`}>
             </div>
             <div class="p-7">
               <h3 class="font-display text-lg font-bold text-[#211810] mb-2">{p.title}</h3>
